@@ -7,22 +7,7 @@ function isMergeableObject(value: unknown): value is Record<string, unknown> {
   );
 }
 
-export function deepClone<T>(value: T): T {
-  if (Array.isArray(value)) {
-    return value.map((item) => deepClone(item)) as T;
-  }
-
-  if (isMergeableObject(value)) {
-    const result: Record<string, unknown> = {};
-    for (const key of Object.keys(value)) {
-      if (key === '__proto__') continue;
-      result[key] = deepClone(value[key]);
-    }
-    return result as T;
-  }
-
-  return value;
-}
+export const deepClone = <T>(value: T): T => structuredClone(value);
 
 /**
  * Deeply merges `source` into a copy of `target`.  Arrays are concatenated
