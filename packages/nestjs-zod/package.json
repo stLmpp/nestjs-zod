@@ -52,6 +52,7 @@
     "build": "tsdown",
     "test": "TZ=UTC vitest run",
     "lint": "eslint",
+    "typecheck": "tsc --noEmit",
     "lint:fix": "eslint  --fix",
     "format:write": "prettier --write \"src/**/*.ts\"",
     "format:check": "prettier --check \"src/**/*.ts\""
@@ -69,30 +70,30 @@
     "@stoplight/spectral-rulesets": "^1.22.7",
     "@swc/core": "^1.15.47",
     "@types/express": "^5.0.6",
-    "@types/lodash": "^4.17.23",
+    "@types/lodash": "^4.17.28",
     "@types/merge-deep": "^3.0.0",
-    "@types/node": "^25.9.1",
+    "@types/node": "^26.6.11",
     "@types/supertest": "^7.2.1",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.14.3",
-    "esbuild": "^0.28.1",
-    "eslint": "^10.6.0",
-    "eslint-config-prettier": "^10.1.8",
-    "express": "^5.2.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "express": "^5.3.0",
     "express-openapi-validator": "^5.6.2",
-    "globals": "^17.6.0",
+    "globals": "^17.14.0",
     "jiti": "^2.7.0",
-    "lodash": "^4.17.23",
-    "prettier": "^3.9.6",
+    "lodash": "^4.18.1",
+    "prettier": "^3.10.2",
     "reflect-metadata": "^0.2.0",
     "rxjs": "^7.8.1",
-    "supertest": "^7.2.2",
+    "supertest": "^7.3.2",
     "tsdown": "^0.22.3",
     "typescript": "5.9.3",
-    "typescript-eslint": "^8.67.0",
+    "typescript-eslint": "^8.75.0",
     "unplugin-swc": "^2.0.0",
     "vitest": "^5.0.1",
-    "zod": "4.4.3",
+    "zod": "4.5.0",
     "zod-v4_0_0": "npm:zod@4.0.0"
   },
   "peerDependencies": {
@@ -105,8 +106,5 @@
     "@nestjs/swagger": {
       "optional": true
     }
-  },
-  "dependencies": {
-    "deepmerge": "^4.3.1"
   }
 }
